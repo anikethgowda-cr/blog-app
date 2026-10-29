@@ -59,6 +59,7 @@ export const profile= async(req,res)=>{
         res.status(500).json({error:"something went wrong"})
    }
 }
+
 export const updateUserDetails=async(req,res)=>{
     let userId = req.userId
     const {username,email,role,avatar,bio}=req.body
